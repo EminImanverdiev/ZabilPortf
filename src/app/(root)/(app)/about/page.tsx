@@ -42,7 +42,7 @@ export default function AboutPage() {
           <div className="flex flex-wrap gap-3 pt-2">
             {RESUME_URL && (
               <a
-                download
+                download="Zabil-Haciyev-CV.pdf"
                 target="_blank"
                 rel="noopener noreferrer nofollow"
                 href={RESUME_URL}

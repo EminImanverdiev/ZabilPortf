@@ -24,7 +24,7 @@ export const SOCIALS = {
   WA: 'https://api.whatsapp.com/send?phone=994508700908&text=Salam!%20M%C9%99lumat%20almaq%20ist%C9%99yir%C9%99m.',
 }
 
-export const RESUME_URL = ''
+export const RESUME_URL = '/cv.pdf'
 
 export const FORMSPREE_KEY = 'xanrbkqp'
 
