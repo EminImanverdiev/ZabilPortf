@@ -1,11 +1,11 @@
-# Zabil Haciyev - Personal Portfolio & Blog
+# Emin Imanverdiev - Personal Portfolio & Blog
 
 Personal portfolio website and technical blog built with **Next.js 14 (App Router)**, **TypeScript**, **Tailwind CSS**, and **MDX**.
 
 ## 🚀 Features
 
-- **Home Page**: Interactive hero section with social links (GitHub, LinkedIn, WhatsApp).
-- **About Me**: Detailed professional timeline, work experiences, education, technical skills matrix (.NET, Microservices, Kafka, RabbitMQ, SQL, Docker, Kubernetes), and languages.
+- **Home Page**: Interactive hero section with social links (GitHub, LinkedIn, Medium, YouTube, WhatsApp).
+- **About Me**: Detailed professional timeline, work experiences, education, technical skills matrix (.NET, SQL, Docker, Architecture), soft skills, and languages.
 - **Projects**: Automated fetch of GitHub repositories via GitHub API.
 - **Blog**: Dynamic MDX blog articles rendered with `sugar-high` syntax highlighting.
 - **Guestbook**: Real-time Firebase Firestore guestbook.

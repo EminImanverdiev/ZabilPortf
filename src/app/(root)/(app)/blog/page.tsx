@@ -6,9 +6,9 @@ import BlogPostItem from './components/BlogPostItem'
 export const dynamic = 'force-dynamic'
 
 export const metadata: Metadata = {
-  title: 'Blog - Zabil Haciyev',
+  title: 'Blog - Emin Imanverdiev',
   openGraph: {
-    title: 'Blog - Zabil Haciyev',
+    title: 'Blog - Emin Imanverdiev',
     url: '/blog',
   },
   alternates: {

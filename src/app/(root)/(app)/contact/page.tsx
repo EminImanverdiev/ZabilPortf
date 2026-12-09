@@ -1,16 +1,16 @@
 import { FORMSPREE_KEY, SOCIALS } from '@/constans/common'
 import { PERSONAL_INFO } from '@/constans/cvData'
 import type { Metadata } from 'next'
-import { FaGithub, FaLinkedin, FaWhatsapp } from 'react-icons/fa'
+import { FaGithub, FaLinkedin, FaMedium, FaWhatsapp, FaYoutube } from 'react-icons/fa'
 import PageTitle from '../components/PageTitle'
 import ContactForm from './components/ContactForm'
 
 export const dynamic = 'force-dynamic'
 
 export const metadata: Metadata = {
-  title: 'Contact - Zabil Haciyev',
+  title: 'Contact - Emin Imanverdiev',
   openGraph: {
-    title: 'Contact - Zabil Haciyev',
+    title: 'Contact - Emin Imanverdiev',
     url: '/contact',
   },
   alternates: {
@@ -81,6 +81,24 @@ export default function ContactPage() {
                 className="rounded bg-neutral-100 p-2 transition-colors hover:bg-black hover:text-white dark:bg-neutral-800 dark:hover:bg-white dark:hover:text-black"
               >
                 <FaLinkedin size={18} />
+              </a>
+              <a
+                href={SOCIALS.MD}
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Medium"
+                className="rounded bg-neutral-100 p-2 transition-colors hover:bg-black hover:text-white dark:bg-neutral-800 dark:hover:bg-white dark:hover:text-black"
+              >
+                <FaMedium size={18} />
+              </a>
+              <a
+                href={SOCIALS.YT}
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="YouTube"
+                className="rounded bg-neutral-100 p-2 transition-colors hover:bg-black hover:text-white dark:bg-neutral-800 dark:hover:bg-white dark:hover:text-black"
+              >
+                <FaYoutube size={18} />
               </a>
               <a
                 href={SOCIALS.WA}

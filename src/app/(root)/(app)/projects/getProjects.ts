@@ -2,7 +2,7 @@ import { IRepository } from '@/types'
 import timeFromNow from '@/utils/time-from-now'
 import 'server-only'
 
-const username = process.env.GH_USERNAME || 'ZabilHaciyev'
+const username = process.env.GH_USERNAME || 'EminImanverdiev'
 const apiKey = process.env.GH_API_KEY
 const baseUrl = `https://api.github.com/users/${username}/repos?type=all&sort=updated&per_page=100`
 

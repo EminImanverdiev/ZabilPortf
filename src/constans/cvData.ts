@@ -17,138 +17,130 @@ export interface ILanguage {
   level: string
 }
 
-export interface ISkillGroup {
-  category: string
-  items: string[]
-}
-
 export const PERSONAL_INFO = {
-  name: 'Zabil Haciyev',
-  firstName: 'Zabil',
-  title: 'Senior .NET Developer',
-  subtitle: 'Technical Lead & Backend Architect',
-  email: 'zabilhajiyev@gmail.com',
-  phone: '+(994) 50 870 09 08',
+  name: 'Emin Imanverdiev',
+  title: 'Software Developer / Backend Developer',
+  email: 'emin.imanverdievv@gmail.com',
+  phone: '(+994) 515888968',
   address: 'Baku, Azerbaijan',
-  bio: 'Backend-focused .NET Developer with 7+ years of hands-on experience in system architecture, microservices, and multi-tenant ERP platforms, including high-load systems and messaging-driven integrations (Kafka, RabbitMQ). Skilled in ASP.NET, C#, and CI/CD-driven delivery pipelines, with additional experience mentoring developers and leading cross-functional teams.',
+  bio: 'Experienced Software Developer specializing in backend engineering, .NET ecosystem, high-performance database design, microservices, and web technologies.',
 }
 
 export const WORK_EXPERIENCES: IWorkExperience[] = [
   {
-    role: 'Technical Lead',
-    company: 'Kontakt Home',
-    period: 'Oct 2025 – Present',
+    role: 'Software Developer',
+    company: 'GAMMA CORPORATION',
+    period: '18/03/2026 – Current',
     highlights: [
-      'Oversaw technical direction across three concurrent teams — e-commerce site redesign, mobile app development, and AI chatbot — conducting code reviews, providing architecture guidance, and resolving cross-team integration challenges.',
-      'Integrated the AI chatbot with the e-commerce site, CRM, and ERP systems, enabling it to autonomously resolve ~70% of customer support inquiries and significantly reducing support team workload.',
-      'Contributed to an e-commerce site redesign that improved site performance by ~30%.',
-      'Authored and maintained technical and business documentation — BRD, FRD, BPMN, SaaS specifications, and API integration guides — in Confluence to align teams and stakeholders.',
-      'Managed sprint planning and task tracking in Jira, optimized Bitbucket CI/CD pipelines, and led retrospectives to continuously improve delivery process.',
-      'Monitored system health and logs across Grafana, Kibana, Elasticsearch, and Kubernetes (via k9s), diagnosing issues across multiple products and containers.',
+      'Implemented new modules for ERP system including user management, reporting, and data processing.',
+      'Optimized complex SQL queries and database structures to improve system performance.',
+      'Integrated external services and APIs for automation of business processes.',
+      'Fixed production bugs, improved existing features, and participated in system refactoring.',
+      'Collaborated with frontend developers and business analysts to implement new requirements.',
+      'Worked with MS SQL Server, stored procedures, and transaction management in large-scale database.',
+      'Participated in deployment, version control, and production support of ERP system.',
     ],
   },
   {
-    role: 'Lead .NET Engineer',
-    company: 'Encode Erp LLC',
-    period: 'Sep 2023 – Oct 2025',
+    role: '.NET / C# Instructor (Part-Time)',
+    company: 'VISION ACADEMY',
+    period: '01/07/2025 – 15/03/2026',
     highlights: [
-      'Re-architected ENCODE ERP — a multi-tenant enterprise platform with high-availability infrastructure — from a monolithic to a microservices-based system: replacing raw ADO.NET queries with Entity Framework and Dapper, removing unnecessary functionality, and splitting the database across multiple servers — improving overall application performance by ~40%.',
-      "Designed and implemented BI dashboards providing real-time business metrics, reducing the company owner's manual module-by-module review time by ~60%.",
-      'Built a low-code report and business-logic constructor — including a payroll calculation module — enabling client companies to configure business rules independently, eliminating the need for developer involvement in per-client customizations.',
-      'Established CI/CD pipelines and Git workflows, and directed full-stack teams across desktop and web platforms, providing mentorship and enforcing testing protocols to ensure system integrity.',
+      'Developed and delivered comprehensive training programs in .NET, C#, SQL, Entity Framework, and Web API based on real industry requirements.',
+      'Created practical exercises, mini-projects, and real-life case studies to help students build strong hands-on technical skills.',
+      'Reviewed student code, identified mistakes, and explained best practices such as Clean Code principles, OOP, and SOLID design patterns.',
+      'Conducted group and one-on-one mentoring sessions, guiding students through career planning, project development, and interview preparation.',
+      'Led students in building end-to-end graduation projects (C# Console applications, Web APIs, database design), providing real world development experience.',
+    ],
+  },
+  {
+    role: 'Backend Developer',
+    company: 'SINAPSMED MMC',
+    period: '25/03/2025 – 01/01/2026',
+    highlights: [
+      'Integrated Google Authentication for secure user access and session management.',
+      'Developed a payment system with transaction flow, validation, and exception handling.',
+      'Implemented SMS service integration for user verification and notifications.',
+      'Deployed backend services using DigitalOcean and configured Nginx for load balancing and reverse proxy.',
+      'Leveraged MediatR for clean and decoupled application logic, improving code scalability.',
+      'Developed and executed unit tests to ensure software reliability and reduce defects.',
     ],
   },
   {
     role: '.NET Developer',
-    company: 'Gamma Corporation',
-    period: 'Feb 2021 – Sep 2023',
+    company: 'MILLISOFT MMC',
+    period: '15/02/2024 – 12/03/2025',
     highlights: [
-      'Enhanced the WinForms procurement system (PRQ) by integrating real-time currency API feeds and automated Office export pipelines, reducing manual data entry time for managers by ~40%.',
-      'Designed and implemented automated modules for budget tracking and multi-level approval workflows, accelerating the vendor approval process from several days to under 24 hours.',
-      'Built integration interfaces and optimized SQL Server stored procedures and background jobs to synchronize stock quantities and pricing in real time from a third-party ERP system, decreasing data processing time by ~50% and ensuring real-time stock accuracy.',
-      'Identified and resolved application bottlenecks by implementing efficient data caching strategies, cutting custom report generation time from minutes to seconds.',
-      'Implemented a real-time notification system using SignalR to alert users of new events and document status changes, with automatic email fallback for unread notifications — allowing users to track documents through every status update without manual application checks.',
+      'Collaborated with frontend developers to ensure smooth API integration and data exchange.',
+      'Resolved technical issues and participated in the continuous improvement of backend systems.',
+      'Led the testing and validation of services, ensuring robustness and reliability in a dynamic environment.',
+      'Spearheaded the implementation of innovative enhancements, boosting overall system performance.',
+      'Developed and executed comprehensive unit tests, identifying and resolving issues efficiently.',
     ],
   },
   {
-    role: '.NET Developer',
-    company: 'All In One Solutions',
-    period: 'Mar 2019 – Jan 2021',
+    role: 'Full-Stack Developer',
+    company: 'DIGITALHANDS MMC',
+    period: '01/01/2022 – 20/01/2024',
     highlights: [
-      'Led the full SDLC in an Agile environment for a cross-functional team of 4 developers, managing sprint planning and successfully delivering 20+ production releases of .NET Core automation services.',
-      'Architected and launched Toothbook.ca, a multi-tenant dental booking platform, scaling the infrastructure to support 50+ clinics and seamlessly process over 10,000 patient appointments monthly.',
-      'Reduced technical debt by decoupling legacy monolithic components into modular RESTful APIs and eliminating duplicate business logic, which decreased new feature time-to-market by 25% and improved system maintainability.',
-      'Implemented secure user authentication and Role-Based Access Control (RBAC) using JWT to ensure the strict privacy of sensitive medical and patient data.',
+      'Developed and executed comprehensive unit tests, identifying and resolving issues to optimize system performance.',
+      'Orchestrated the deployment of web applications, overseeing the entire process from development to release.',
+      'Facilitated the translation of business requirements into actionable tasks, leading to successful updates.',
+      'Managed end-to-end project lifecycle, ensuring strict adherence to timelines and quality standards.',
+      'Collaborated cross-functionally with teams to address client needs and deliver high-impact web solutions.',
     ],
   },
 ]
 
 export const EDUCATION: IEducation[] = [
   {
-    degree: 'Master of Science – Software for Computer Systems and Networks',
+    degree: "Master's Degree of Information Technology",
     institution: 'Azerbaijan Technical University',
-    period: '09/2022 – 06/2024',
+    period: '15/08/2025 – Current',
   },
   {
-    degree: 'Bachelor of Science – Computer Science',
+    degree: "Bachelor's Degree of Information Technology",
     institution: 'Azerbaijan State Oil and Industry University',
-    period: '09/2018 – 06/2022',
+    period: '15/09/2021 – 31/05/2025',
   },
   {
-    degree: 'Full-Stack Development',
-    institution: 'STEP IT Academy',
-    period: '09/2019 – 04/2022',
+    degree: 'Advanced Backend and Microservice Development',
+    institution: 'IT Brains Academy (Technest Program - 100% Scholarship)',
+    period: '26/07/2024',
   },
 ]
 
-export const TECHNICAL_SKILLS: ISkillGroup[] = [
-  {
-    category: 'Backend Development',
-    items: ['.NET Core (MVC, Web API, Razor .NET 6/7/8/9)', 'ASP.NET', 'C#', 'C', 'C++', 'Python', 'PHP'],
-  },
-  {
-    category: 'Desktop Development',
-    items: ['WPF', 'WinForms'],
-  },
-  {
-    category: 'DBMS / RDBMS & ORM',
-    items: ['MS SQL', 'MongoDB', 'MySQL', 'Entity Framework', 'Dapper', 'ADO.NET'],
-  },
-  {
-    category: 'Messaging, Caching & Real-Time',
-    items: ['RabbitMQ', 'Apache Kafka', 'Redis', 'Varnish', 'SignalR'],
-  },
-  {
-    category: 'Frontend Development',
-    items: ['HTML/CSS', 'SASS/SCSS', 'Bootstrap', 'JavaScript', 'Ajax', 'React'],
-  },
-  {
-    category: 'Concepts & Architecture',
-    items: [
-      'OOP',
-      'S.O.L.I.D. Principles',
-      'RESTful API',
-      'Design Patterns',
-      'Monolith & Microservices',
-      'MVC / MVP / MVVM',
-      'Network & System Programming',
-      'Agile / Scrum',
-      'Automation & Bots',
-      'Server & Cloud',
-    ],
-  },
-  {
-    category: 'Monitoring, Security & Analysis',
-    items: ['Grafana', 'Kibana', 'Elasticsearch', 'JWT Authentication', 'RBAC', 'BRD / FRD / BPMN', 'SaaS Specs'],
-  },
-  {
-    category: 'DevOps & Tools',
-    items: ['Git', 'GitHub', 'CI/CD Pipelines', 'Docker', 'Kubernetes (k9s)', 'Jira', 'Confluence', 'Azure', 'Swagger', 'Postman', 'Plesk'],
-  },
-]
+export const TECHNICAL_SKILLS = {
+  backend: ['C#', 'ASP.NET Core', 'ASP.NET Core Web API', 'MVC', 'Entity Framework / EF Core', 'Dapper', 'LINQ'],
+  architecture: [
+    'N-tier Architecture',
+    'Onion Architecture',
+    'CQRS Design Pattern',
+    'MediatR',
+    'Repository Design Pattern',
+    'OOP',
+    'SOLID Principles',
+    'Clean Code',
+    'Design Patterns',
+  ],
+  databases: ['MS SQL Server (T-SQL)', 'PostgreSQL', 'Oracle'],
+  devopsTools: [
+    'Docker',
+    'Redis',
+    'Nginx',
+    'DigitalOcean',
+    'Git / GitHub / GitLab',
+    'JWT',
+    'FluentValidation',
+    'AutoMapper',
+    'Unit Testing',
+  ],
+  frontend: ['HTML', 'CSS', 'JavaScript', 'React.js (Vite)', 'jQuery', 'JSON'],
+}
+
+export const SOFT_SKILLS = ['Problem Solving', 'Communication', 'Analytical Thinking', 'Critical Thinking', 'Time Management']
 
 export const LANGUAGES: ILanguage[] = [
-  { language: 'English', level: 'Full Professional Proficiency' },
-  { language: 'Russian', level: 'Native or Bilingual Proficiency' },
-  { language: 'Azerbaijani', level: 'Native or Bilingual Proficiency' },
+  { language: 'English', level: 'B2 (Independent User)' },
+  { language: 'Russian', level: 'A2 / B1 (Basic/Independent User)' },
 ]

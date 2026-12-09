@@ -3,12 +3,12 @@ import PageTitleAnimation from './components/PageTitleAnimation'
 import RootBackground from './components/RootBackground'
 
 export const metadata: Metadata = {
-  title: 'Zabil Haciyev',
-  description: 'I’m Zabil Haciyev, Senior .NET Developer and Technical Lead based in Baku, Azerbaijan.',
+  title: 'Emin Imanverdiev',
+  description: 'I’m Emin Imanverdiev, Backend & Software Developer based in Baku, Azerbaijan.',
   openGraph: {
     images: '/media/poster.jpg',
-    title: 'Zabil Haciyev',
-    description: 'I’m Zabil Haciyev, Senior .NET Developer and Technical Lead based in Baku, Azerbaijan.',
+    title: 'Emin Imanverdiev',
+    description: 'I’m Emin Imanverdiev, Backend & Software Developer based in Baku, Azerbaijan.',
     url: '/',
   },
   alternates: {

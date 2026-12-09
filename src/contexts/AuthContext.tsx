@@ -67,6 +67,6 @@ export const useAuth = () => React.useContext(AuthContext)
 
 export const useAuthIsAdmin = () => {
   const auth = useAuth()
-  if (auth.user?.email === 'zabilhajiyev@gmail.com') return true
+  if (auth.user?.email === 'emin.imanverdievv@gmail.com') return true
   return false
 }

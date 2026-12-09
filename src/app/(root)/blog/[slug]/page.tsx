@@ -14,7 +14,7 @@ export function generateMetadata({ params }: { params: { slug: string } }): Meta
     title: post.metadata.title,
     description: post.metadata.summary,
     authors: {
-      name: 'Zabil Haciyev',
+      name: 'Emin Imanverdiev',
     },
     openGraph: {
       title: post.metadata.title,
@@ -51,7 +51,7 @@ export default async function BlogDetailPage({ params }: { params: { slug: strin
             url: `${HOST}/blog/${post.slug}`,
             author: {
               '@type': 'Person',
-              name: 'Zabil Haciyev',
+              name: 'Emin Imanverdiev',
             },
           }),
         }}
