@@ -1,0 +1,42 @@
+import { FiBookOpen, FiClipboard, FiGlobe, FiHome, FiMail, FiUser } from 'react-icons/fi'
+
+export const HOST = process.env.NEXT_PUBLIC_HOST || 'http://localhost:3000'
+
+export const NAV_ITEMS = [
+  { path: '/', label: 'Home', Icon: FiHome },
+  { path: '/about', label: 'About', Icon: FiUser },
+  { path: '/blog', label: 'Blog', Icon: FiGlobe },
+  { path: '/projects', label: 'Projects', Icon: FiClipboard },
+  { path: '/contact', label: 'Contact', Icon: FiMail },
+  { path: '/guestbook', label: 'Guestbook', Icon: FiBookOpen },
+]
+
+export const PAGE_TITLES = {
+  '/': '._',
+  '/about': 'About',
+  '/blog': 'Blog',
+  '/contact': 'Contact',
+  '/projects': 'Projects',
+  '/guestbook': 'Guestbook',
+}
+
+export const SOCIALS = {
+  GH: 'https://github.com/ZabilHaciyev',
+  IN: 'https://www.linkedin.com/in/zabil-haciyev/',
+  WA: 'https://api.whatsapp.com/send?phone=994508700908&text=Salam!%20M%C9%99lumat%20almaq%20ist%C9%99yir%C9%99m.',
+}
+
+export const RESUME_URL = ''
+
+export const FORMSPREE_KEY = 'xanrbkqp'
+
+export const FIREBASE_CONFIG = {
+  apiKey: 'AIzaSyCVXW6MTdRVtYPTOoV92ruBQ3ZQcF5Ho0g',
+  authDomain: 'dede-ard.firebaseapp.com',
+  databaseURL: 'https://dede-ard.firebaseio.com',
+  projectId: 'dede-ard',
+  storageBucket: 'dede-ard.appspot.com',
+  messagingSenderId: '120930847292',
+  appId: '1:120930847292:web:eb77034f59e9ee37b65139',
+  measurementId: 'G-KJRFL3X06T',
+}
