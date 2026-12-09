@@ -19,15 +19,12 @@ export const PAGE_TITLES = {
 }
 
 export const SOCIALS = {
-  GH: 'https://github.com/EminImanverdiev',
-  IN: 'https://www.linkedin.com/in/eminimanverdiev/',
-  MD: 'https://medium.com/@eminimanverdiev',
-  YT: 'https://www.youtube.com/@Eminimanverdiyev',
-  WA: 'https://api.whatsapp.com/send?phone=994515888968&text=Salam!%20M%C9%99lumat%20almaq%20ist%C9%99yir%C9%99m.',
-  IG: 'https://www.instagram.com/imanverd1ev',
+  GH: 'https://github.com/ZabilHaciyev',
+  IN: 'https://www.linkedin.com/in/zabil-haciyev/',
+  WA: 'https://api.whatsapp.com/send?phone=994508700908&text=Salam!%20M%C9%99lumat%20almaq%20ist%C9%99yir%C9%99m.',
 }
 
-export const RESUME_URL = 'https://drive.google.com/file/d/1L_Bb6kBzD6SQdFNlU9BJy3JALUCt3fw3/view?usp=sharing'
+export const RESUME_URL = ''
 
 export const FORMSPREE_KEY = 'xanrbkqp'
 

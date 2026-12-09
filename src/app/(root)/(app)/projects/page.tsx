@@ -6,9 +6,9 @@ import getProjects from './getProjects'
 export const revalidate = 3600
 
 export const metadata: Metadata = {
-  title: 'Projects - Emin Imanverdiev',
+  title: 'Projects - Zabil Haciyev',
   openGraph: {
-    title: 'Projects - Emin Imanverdiev',
+    title: 'Projects - Zabil Haciyev',
     url: '/projects',
   },
   alternates: {

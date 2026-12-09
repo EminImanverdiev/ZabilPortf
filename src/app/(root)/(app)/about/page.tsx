@@ -1,18 +1,16 @@
-import eminProfile from '@/assets/emin.jpg'
 import { RESUME_URL } from '@/constans/common'
-import { EDUCATION, LANGUAGES, PERSONAL_INFO, SOFT_SKILLS, TECHNICAL_SKILLS, WORK_EXPERIENCES } from '@/constans/cvData'
+import { EDUCATION, LANGUAGES, PERSONAL_INFO, TECHNICAL_SKILLS, WORK_EXPERIENCES } from '@/constans/cvData'
 import type { Metadata } from 'next'
-import Image from 'next/image'
 import Link from 'next/link'
-import { FaBriefcase, FaCheckCircle, FaCode, FaGlobe, FaGraduationCap, FaUserTie } from 'react-icons/fa'
+import { FaBriefcase, FaCode, FaGlobe, FaGraduationCap } from 'react-icons/fa'
 import PageTitle from '../components/PageTitle'
 
 export const dynamic = 'force-dynamic'
 
 export const metadata: Metadata = {
-  title: 'About - Emin Imanverdiev',
+  title: 'About - Zabil Haciyev',
   openGraph: {
-    title: 'About - Emin Imanverdiev',
+    title: 'About - Zabil Haciyev',
     url: '/about',
   },
   alternates: {
@@ -27,22 +25,14 @@ export default function AboutPage() {
 
       {/* Header Bio Section */}
       <div className="md:flex md:items-start md:gap-8">
-        <div className="mb-6 shrink-0 md:mb-0 md:w-52">
-          <div className="overflow-hidden rounded-2xl border border-neutral-200 bg-neutral-100 shadow-md dark:border-neutral-800 dark:bg-neutral-900">
-            <Image
-              src={eminProfile}
-              alt="Emin Imanverdiev"
-              width={600}
-              height={600}
-              className="block aspect-square h-auto w-full object-cover transition-transform duration-300 hover:scale-105"
-              placeholder="blur"
-              priority
-            />
+        <div className="mb-6 shrink-0 md:mb-0 md:w-44">
+          <div className="flex aspect-square items-center justify-center rounded-2xl border border-neutral-200 bg-neutral-100 text-4xl font-extrabold tracking-tight shadow-md dark:border-neutral-800 dark:bg-neutral-900">
+            ZH
           </div>
         </div>
 
         <div className="flex-1 space-y-4">
-          <h2 className="text-2xl font-extrabold tracking-tight">Hey, I’m Emin Imanverdiev 👋</h2>
+          <h2 className="text-2xl font-extrabold tracking-tight">Hey, I’m {PERSONAL_INFO.name} 👋</h2>
           <p className="text-sm font-medium text-neutral-600 dark:text-neutral-400">
             {PERSONAL_INFO.title} • {PERSONAL_INFO.address}
           </p>
@@ -50,15 +40,17 @@ export default function AboutPage() {
           <p className="text-sm leading-relaxed opacity-90">{PERSONAL_INFO.bio}</p>
 
           <div className="flex flex-wrap gap-3 pt-2">
-            <a
-              download
-              target="_blank"
-              rel="noopener noreferrer nofollow"
-              href={RESUME_URL}
-              className="inline-flex items-center gap-2 rounded-lg bg-black px-5 py-2.5 text-xs font-semibold text-white transition-colors hover:bg-neutral-800 dark:bg-white dark:text-black dark:hover:bg-neutral-200"
-            >
-              Download CV
-            </a>
+            {RESUME_URL && (
+              <a
+                download
+                target="_blank"
+                rel="noopener noreferrer nofollow"
+                href={RESUME_URL}
+                className="inline-flex items-center gap-2 rounded-lg bg-black px-5 py-2.5 text-xs font-semibold text-white transition-colors hover:bg-neutral-800 dark:bg-white dark:text-black dark:hover:bg-neutral-200"
+              >
+                Download CV
+              </a>
+            )}
 
             <Link
               href="/contact"
@@ -74,7 +66,7 @@ export default function AboutPage() {
       <div className="space-y-6">
         <div className="flex items-center gap-3 border-b border-neutral-200 pb-3 dark:border-neutral-800">
           <FaBriefcase size={20} className="text-neutral-500" />
-          <h3 className="text-xl font-bold">Work Experience</h3>
+          <h3 className="text-xl font-bold">Professional Experience</h3>
         </div>
 
         <div className="relative ml-3 space-y-8 border-l border-neutral-300 pl-6 dark:border-neutral-700">
@@ -101,11 +93,11 @@ export default function AboutPage() {
         </div>
       </div>
 
-      {/* Education & Certificates Section */}
+      {/* Education Section */}
       <div className="space-y-6">
         <div className="flex items-center gap-3 border-b border-neutral-200 pb-3 dark:border-neutral-800">
           <FaGraduationCap size={22} className="text-neutral-500" />
-          <h3 className="text-xl font-bold">Education &amp; Certification</h3>
+          <h3 className="text-xl font-bold">Education</h3>
         </div>
 
         <div className="grid grid-cols-1 gap-4 md:grid-cols-3">
@@ -130,98 +122,37 @@ export default function AboutPage() {
         </div>
 
         <div className="grid grid-cols-1 gap-6 text-xs md:grid-cols-2">
-          <div className="space-y-2">
-            <h4 className="text-[11px] font-semibold uppercase tracking-wider text-neutral-500">Backend &amp; Core .NET</h4>
-            <div className="flex flex-wrap gap-1.5">
-              {TECHNICAL_SKILLS.backend.map((skill, i) => (
-                <span key={i} className="rounded bg-neutral-200/80 px-2.5 py-1 font-medium dark:bg-neutral-800">
-                  {skill}
-                </span>
-              ))}
+          {TECHNICAL_SKILLS.map((group, idx) => (
+            <div key={idx} className="space-y-2">
+              <h4 className="text-[11px] font-semibold uppercase tracking-wider text-neutral-500">{group.category}</h4>
+              <div className="flex flex-wrap gap-1.5">
+                {group.items.map((skill, i) => (
+                  <span key={i} className="rounded bg-neutral-200/80 px-2.5 py-1 font-medium dark:bg-neutral-800">
+                    {skill}
+                  </span>
+                ))}
+              </div>
             </div>
-          </div>
-
-          <div className="space-y-2">
-            <h4 className="text-[11px] font-semibold uppercase tracking-wider text-neutral-500">Architecture &amp; Patterns</h4>
-            <div className="flex flex-wrap gap-1.5">
-              {TECHNICAL_SKILLS.architecture.map((skill, i) => (
-                <span key={i} className="rounded bg-neutral-200/80 px-2.5 py-1 font-medium dark:bg-neutral-800">
-                  {skill}
-                </span>
-              ))}
-            </div>
-          </div>
-
-          <div className="space-y-2">
-            <h4 className="text-[11px] font-semibold uppercase tracking-wider text-neutral-500">Databases</h4>
-            <div className="flex flex-wrap gap-1.5">
-              {TECHNICAL_SKILLS.databases.map((skill, i) => (
-                <span key={i} className="rounded bg-neutral-200/80 px-2.5 py-1 font-medium dark:bg-neutral-800">
-                  {skill}
-                </span>
-              ))}
-            </div>
-          </div>
-
-          <div className="space-y-2">
-            <h4 className="text-[11px] font-semibold uppercase tracking-wider text-neutral-500">DevOps, Tools &amp; Frameworks</h4>
-            <div className="flex flex-wrap gap-1.5">
-              {TECHNICAL_SKILLS.devopsTools.map((skill, i) => (
-                <span key={i} className="rounded bg-neutral-200/80 px-2.5 py-1 font-medium dark:bg-neutral-800">
-                  {skill}
-                </span>
-              ))}
-            </div>
-          </div>
-
-          <div className="space-y-2 md:col-span-2">
-            <h4 className="text-[11px] font-semibold uppercase tracking-wider text-neutral-500">Frontend Technologies</h4>
-            <div className="flex flex-wrap gap-1.5">
-              {TECHNICAL_SKILLS.frontend.map((skill, i) => (
-                <span key={i} className="rounded bg-neutral-200/80 px-2.5 py-1 font-medium dark:bg-neutral-800">
-                  {skill}
-                </span>
-              ))}
-            </div>
-          </div>
+          ))}
         </div>
       </div>
 
-      {/* Soft Skills & Languages Section */}
-      <div className="grid grid-cols-1 gap-8 md:grid-cols-2">
-        {/* Soft Skills */}
-        <div className="space-y-4">
-          <div className="flex items-center gap-2 border-b border-neutral-200 pb-2 dark:border-neutral-800">
-            <FaUserTie size={18} className="text-neutral-500" />
-            <h3 className="text-lg font-bold">Soft Skills</h3>
-          </div>
-          <div className="flex flex-wrap gap-2 text-xs">
-            {SOFT_SKILLS.map((skill, idx) => (
-              <span
-                key={idx}
-                className="flex items-center gap-1.5 rounded-full border border-neutral-300 px-3 py-1 font-medium dark:border-neutral-700"
-              >
-                <FaCheckCircle className="text-emerald-500" size={12} />
-                {skill}
-              </span>
-            ))}
-          </div>
+      {/* Languages Section */}
+      <div className="space-y-4">
+        <div className="flex items-center gap-2 border-b border-neutral-200 pb-2 dark:border-neutral-800">
+          <FaGlobe size={18} className="text-neutral-500" />
+          <h3 className="text-lg font-bold">Languages</h3>
         </div>
-
-        {/* Languages */}
-        <div className="space-y-4">
-          <div className="flex items-center gap-2 border-b border-neutral-200 pb-2 dark:border-neutral-800">
-            <FaGlobe size={18} className="text-neutral-500" />
-            <h3 className="text-lg font-bold">Languages</h3>
-          </div>
-          <div className="space-y-2 text-xs">
-            {LANGUAGES.map((lang, idx) => (
-              <div key={idx} className="flex items-center justify-between border-b border-neutral-100 pb-1.5 dark:border-neutral-850">
-                <span className="font-semibold">{lang.language}</span>
-                <span className="font-mono opacity-75">{lang.level}</span>
-              </div>
-            ))}
-          </div>
+        <div className="grid grid-cols-1 gap-4 text-xs md:grid-cols-3">
+          {LANGUAGES.map((lang, idx) => (
+            <div
+              key={idx}
+              className="flex flex-col justify-between rounded-xl border border-neutral-200 bg-neutral-50/50 p-3 dark:border-neutral-800 dark:bg-neutral-900/40"
+            >
+              <span className="font-semibold">{lang.language}</span>
+              <span className="mt-1 font-mono opacity-75">{lang.level}</span>
+            </div>
+          ))}
         </div>
       </div>
     </div>
